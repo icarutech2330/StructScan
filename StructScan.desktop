@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=StructScan
+Comment=Thermal structural scanning and analysis dashboard
+Exec=/home/rpi/structscan/run_structscan.sh
+Path=/home/rpi/structscan
+Icon=/home/rpi/structscan/assets/structscan_logo.png
+Terminal=false
+Categories=Science;Engineering;Utility;
+Keywords=thermal;scan;structural;camera;analysis;
+StartupNotify=true

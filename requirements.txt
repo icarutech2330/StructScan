@@ -1,0 +1,9 @@
+numpy
+opencv-python
+pyserial
+Pillow
+gpiozero
+picamera2
+openai
+python-dotenv
+PyQt6
